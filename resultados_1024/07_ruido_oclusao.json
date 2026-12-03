@@ -1,0 +1,94 @@
+{
+  "airport.png": {
+    "sal_pimenta_0.01": {
+      "psnr": 28.825635632626717,
+      "pixeis_corretos_pct": 99.0224838256836
+    },
+    "sal_pimenta_0.05": {
+      "psnr": 21.681749207397203,
+      "pixeis_corretos_pct": 94.94123458862305
+    },
+    "sal_pimenta_0.1": {
+      "psnr": 18.71999096593789,
+      "pixeis_corretos_pct": 90.06738662719727
+    },
+    "sal_pimenta_0.2": {
+      "psnr": 15.703482267289242,
+      "pixeis_corretos_pct": 80.02519607543945
+    },
+    "gauss_sigma_5": {
+      "psnr": 8.98006082644403,
+      "pixeis_corretos_pct": 8.303070068359375
+    },
+    "gauss_sigma_15": {
+      "psnr": 8.853698394982983,
+      "pixeis_corretos_pct": 3.01513671875
+    },
+    "gauss_sigma_30": {
+      "psnr": 8.768628436996067,
+      "pixeis_corretos_pct": 1.7217636108398438
+    },
+    "oclusao_6.25%": {
+      "psnr": 20.76534313791445,
+      "pixeis_corretos_pct": 93.77574920654297
+    },
+    "oclusao_12.5%": {
+      "psnr": 17.764483059064034,
+      "pixeis_corretos_pct": 87.5539779663086
+    },
+    "oclusao_25%": {
+      "psnr": 14.738072078068022,
+      "pixeis_corretos_pct": 75.09794235229492
+    },
+    "oclusao_50%": {
+      "psnr": 11.756647723293025,
+      "pixeis_corretos_pct": 50.2131462097168
+    }
+  },
+  "plane.png": {
+    "sal_pimenta_0.01": {
+      "psnr": 26.2667270951141,
+      "pixeis_corretos_pct": 99.00121688842773
+    },
+    "sal_pimenta_0.05": {
+      "psnr": 19.35518362544826,
+      "pixeis_corretos_pct": 95.01171112060547
+    },
+    "sal_pimenta_0.1": {
+      "psnr": 16.30241825508127,
+      "pixeis_corretos_pct": 90.03477096557617
+    },
+    "sal_pimenta_0.2": {
+      "psnr": 13.30144648567259,
+      "pixeis_corretos_pct": 79.99601364135742
+    },
+    "gauss_sigma_5": {
+      "psnr": 6.7066386159807925,
+      "pixeis_corretos_pct": 8.326530456542969
+    },
+    "gauss_sigma_15": {
+      "psnr": 6.398919031962103,
+      "pixeis_corretos_pct": 3.0364990234375
+    },
+    "gauss_sigma_30": {
+      "psnr": 6.454815511617122,
+      "pixeis_corretos_pct": 1.7365455627441406
+    },
+    "oclusao_6.25%": {
+      "psnr": 18.37166394189419,
+      "pixeis_corretos_pct": 93.77546310424805
+    },
+    "oclusao_12.5%": {
+      "psnr": 15.353191679116184,
+      "pixeis_corretos_pct": 87.55016326904297
+    },
+    "oclusao_25%": {
+      "psnr": 12.35942891434556,
+      "pixeis_corretos_pct": 75.10061264038086
+    },
+    "oclusao_50%": {
+      "psnr": 9.343955125159447,
+      "pixeis_corretos_pct": 50.209712982177734
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "airport.png": {
+    "modo_A_protocolo": {
+      "NPCR": 99.60920333862305,
+      "UACI": 33.45440670088226
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 9.5367431640625e-05,
+      "UACI": 3.3846088484221815e-05
+    }
+  },
+  "plane.png": {
+    "modo_A_protocolo": {
+      "NPCR": 99.60872173309326,
+      "UACI": 33.47429909425623
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 9.5367431640625e-05,
+      "UACI": 3.571603812423407e-05
+    }
+  }
+}

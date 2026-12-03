@@ -1,0 +1,122 @@
+{
+  "airplane.png": {
+    "modo_A_protocolo": {
+      "NPCR": 99.60128784179688,
+      "UACI": 33.350456387388945
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.00152587890625,
+      "UACI": 0.0003814697265625
+    }
+  },
+  "airport.png": {
+    "modo_A_protocolo": {
+      "NPCR": 99.6112060546875,
+      "UACI": 33.38760226380591
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.00152587890625,
+      "UACI": 0.00037249396829044115
+    }
+  },
+  "baboon.png": {
+    "modo_A_protocolo": {
+      "NPCR": 99.59922790527344,
+      "UACI": 33.450570798387716
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.00152587890625,
+      "UACI": 0.0002558091107536765
+    }
+  },
+  "house.png": {
+    "modo_A_protocolo": {
+      "NPCR": 99.62005615234375,
+      "UACI": 33.48816456514247
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.00152587890625,
+      "UACI": 0.0007659313725490196
+    }
+  },
+  "peppers.png": {
+    "modo_A_protocolo": {
+      "NPCR": 99.60655212402344,
+      "UACI": 33.45277195350796
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.00152587890625,
+      "UACI": 0.0005041384229473038
+    }
+  },
+  "plane.png": {
+    "modo_A_protocolo": {
+      "NPCR": 99.61296081542969,
+      "UACI": 33.415476780311735
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.00152587890625,
+      "UACI": 0.0002872242647058824
+    }
+  },
+  "road.jpg": {
+    "modo_A_protocolo": {
+      "NPCR": 99.61006164550781,
+      "UACI": 33.433673933440566
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.00152587890625,
+      "UACI": 0.00026628082873774513
+    }
+  },
+  "scale.png": {
+    "modo_A_protocolo": {
+      "NPCR": 99.60983276367188,
+      "UACI": 33.401938943301936
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.00152587890625,
+      "UACI": 0.0007599475337009805
+    }
+  },
+  "tank.png": {
+    "modo_A_protocolo": {
+      "NPCR": 99.61334228515625,
+      "UACI": 33.44665287990197
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.00152587890625,
+      "UACI": 0.0004263485179227942
+    }
+  },
+  "tank2.png": {
+    "modo_A_protocolo": {
+      "NPCR": 99.61235046386719,
+      "UACI": 33.531917796415435
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.00152587890625,
+      "UACI": 0.00047421922870710784
+    }
+  },
+  "topview.jpg": {
+    "modo_A_protocolo": {
+      "NPCR": 99.60655212402344,
+      "UACI": 33.418659285003066
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.00152587890625,
+      "UACI": 0.0005265778186274511
+    }
+  },
+  "woman.png": {
+    "modo_A_protocolo": {
+      "NPCR": 99.6099853515625,
+      "UACI": 33.490551817650896
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.00152587890625,
+      "UACI": 0.00036202225030637256
+    }
+  }
+}

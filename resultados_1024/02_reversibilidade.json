@@ -1,0 +1,10 @@
+{
+  "airport.png": {
+    "identica": true,
+    "mse": 0.0
+  },
+  "plane.png": {
+    "identica": true,
+    "mse": 0.0
+  }
+}

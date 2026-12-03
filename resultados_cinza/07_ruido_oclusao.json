@@ -1,0 +1,140 @@
+{
+  "airplane.png": {
+    "sal_pimenta_0.01": {
+      "psnr": 28.122535264173663,
+      "pixeis_corretos_pct": 99.01161193847656
+    },
+    "sal_pimenta_0.05": {
+      "psnr": 21.020988928354992,
+      "pixeis_corretos_pct": 95.02029418945312
+    },
+    "sal_pimenta_0.1": {
+      "psnr": 17.961359748654814,
+      "pixeis_corretos_pct": 89.96620178222656
+    },
+    "sal_pimenta_0.2": {
+      "psnr": 14.952893312847415,
+      "pixeis_corretos_pct": 79.95147705078125
+    },
+    "gauss_sigma_5": {
+      "psnr": 8.258528876235353,
+      "pixeis_corretos_pct": 8.271026611328125
+    },
+    "gauss_sigma_15": {
+      "psnr": 8.218344202516276,
+      "pixeis_corretos_pct": 3.0193328857421875
+    },
+    "gauss_sigma_30": {
+      "psnr": 8.119821890934343,
+      "pixeis_corretos_pct": 1.6651153564453125
+    },
+    "oclusao_6.25%": {
+      "psnr": 19.965298103685612,
+      "pixeis_corretos_pct": 93.77250671386719
+    },
+    "oclusao_12.5%": {
+      "psnr": 17.031153359377214,
+      "pixeis_corretos_pct": 87.54844665527344
+    },
+    "oclusao_25%": {
+      "psnr": 14.00321040787,
+      "pixeis_corretos_pct": 75.10032653808594
+    },
+    "oclusao_50%": {
+      "psnr": 11.000818702901086,
+      "pixeis_corretos_pct": 50.20294189453125
+    }
+  },
+  "airport.png": {
+    "sal_pimenta_0.01": {
+      "psnr": 28.775527961136067,
+      "pixeis_corretos_pct": 99.00588989257812
+    },
+    "sal_pimenta_0.05": {
+      "psnr": 21.79948708516261,
+      "pixeis_corretos_pct": 95.08819580078125
+    },
+    "sal_pimenta_0.1": {
+      "psnr": 18.787729520370014,
+      "pixeis_corretos_pct": 90.02952575683594
+    },
+    "sal_pimenta_0.2": {
+      "psnr": 15.744280637746094,
+      "pixeis_corretos_pct": 79.96559143066406
+    },
+    "gauss_sigma_5": {
+      "psnr": 9.244227135294574,
+      "pixeis_corretos_pct": 8.282470703125
+    },
+    "gauss_sigma_15": {
+      "psnr": 8.802184300594156,
+      "pixeis_corretos_pct": 3.011322021484375
+    },
+    "gauss_sigma_30": {
+      "psnr": 8.806860494787863,
+      "pixeis_corretos_pct": 1.6815185546875
+    },
+    "oclusao_6.25%": {
+      "psnr": 20.8599852621673,
+      "pixeis_corretos_pct": 93.77365112304688
+    },
+    "oclusao_12.5%": {
+      "psnr": 17.794587497367466,
+      "pixeis_corretos_pct": 87.55264282226562
+    },
+    "oclusao_25%": {
+      "psnr": 14.808671475330355,
+      "pixeis_corretos_pct": 75.1007080078125
+    },
+    "oclusao_50%": {
+      "psnr": 11.790677527340645,
+      "pixeis_corretos_pct": 50.20027160644531
+    }
+  },
+  "baboon.png": {
+    "sal_pimenta_0.01": {
+      "psnr": 29.54856622526179,
+      "pixeis_corretos_pct": 98.98033142089844
+    },
+    "sal_pimenta_0.05": {
+      "psnr": 22.48363280414276,
+      "pixeis_corretos_pct": 94.94895935058594
+    },
+    "sal_pimenta_0.1": {
+      "psnr": 19.629978237703792,
+      "pixeis_corretos_pct": 90.17486572265625
+    },
+    "sal_pimenta_0.2": {
+      "psnr": 16.549220914942737,
+      "pixeis_corretos_pct": 80.19065856933594
+    },
+    "gauss_sigma_5": {
+      "psnr": 9.973118408868642,
+      "pixeis_corretos_pct": 8.343124389648438
+    },
+    "gauss_sigma_15": {
+      "psnr": 9.644649881959241,
+      "pixeis_corretos_pct": 3.054046630859375
+    },
+    "gauss_sigma_30": {
+      "psnr": 9.581381739489816,
+      "pixeis_corretos_pct": 1.6681671142578125
+    },
+    "oclusao_6.25%": {
+      "psnr": 21.60200319782158,
+      "pixeis_corretos_pct": 93.77288818359375
+    },
+    "oclusao_12.5%": {
+      "psnr": 18.52755904018205,
+      "pixeis_corretos_pct": 87.55226135253906
+    },
+    "oclusao_25%": {
+      "psnr": 15.551644582780524,
+      "pixeis_corretos_pct": 75.10452270507812
+    },
+    "oclusao_50%": {
+      "psnr": 12.520590547368187,
+      "pixeis_corretos_pct": 50.202178955078125
+    }
+  }
+}

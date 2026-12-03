@@ -1,0 +1,134 @@
+{
+  "airplane.png": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.61090087890625,
+      "UACI": 33.450658461626844
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 8.0235887717608,
+      "entropia": 7.997152178973603,
+      "pixeis_corretos_pct": 0.38909912109375
+    }
+  },
+  "airport.png": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.599609375,
+      "UACI": 33.485605277267155
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 8.82836233342297,
+      "entropia": 7.997201489966282,
+      "pixeis_corretos_pct": 0.400390625
+    }
+  },
+  "baboon.png": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.6160888671875,
+      "UACI": 33.43269737094056
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 9.697206164767618,
+      "entropia": 7.996900922137643,
+      "pixeis_corretos_pct": 0.3839111328125
+    }
+  },
+  "house.png": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.6124267578125,
+      "UACI": 33.43513159658394
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 9.265773687419076,
+      "entropia": 7.997434237432175,
+      "pixeis_corretos_pct": 0.3875732421875
+    }
+  },
+  "peppers.png": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.62127685546875,
+      "UACI": 33.410758224188115
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 8.896281335360353,
+      "entropia": 7.9972013054744675,
+      "pixeis_corretos_pct": 0.37872314453125
+    }
+  },
+  "plane.png": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.5941162109375,
+      "UACI": 33.448555740655635
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 6.3394402174886295,
+      "entropia": 7.9969977362094395,
+      "pixeis_corretos_pct": 0.4058837890625
+    }
+  },
+  "road.jpg": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.613037109375,
+      "UACI": 33.46297798904718
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 6.070148270689171,
+      "entropia": 7.9971204924629955,
+      "pixeis_corretos_pct": 0.386962890625
+    }
+  },
+  "scale.png": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.61334228515625,
+      "UACI": 33.46036305147059
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 4.932155014226858,
+      "entropia": 7.997291298888591,
+      "pixeis_corretos_pct": 0.38665771484375
+    }
+  },
+  "tank.png": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.59136962890625,
+      "UACI": 33.40151798023897
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 10.212868121599232,
+      "entropia": 7.9974297562862,
+      "pixeis_corretos_pct": 0.40863037109375
+    }
+  },
+  "tank2.png": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.61456298828125,
+      "UACI": 33.460915958180145
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 10.087819023869576,
+      "entropia": 7.997084620107307,
+      "pixeis_corretos_pct": 0.38543701171875
+    }
+  },
+  "topview.jpg": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.61822509765625,
+      "UACI": 33.470503264782465
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 8.249601607342084,
+      "entropia": 7.997370890215737,
+      "pixeis_corretos_pct": 0.38177490234375
+    }
+  },
+  "woman.png": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.61517333984375,
+      "UACI": 33.512044270833336
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 8.993400047229477,
+      "entropia": 7.99710737326451,
+      "pixeis_corretos_pct": 0.38482666015625
+    }
+  }
+}

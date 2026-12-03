@@ -1,0 +1,5 @@
+{
+  "tentativas": 200,
+  "rejeitados": 200,
+  "replay_rejeitado": true
+}

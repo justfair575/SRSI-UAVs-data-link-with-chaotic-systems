@@ -1,0 +1,24 @@
+{
+  "airport.png": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.60966110229492,
+      "UACI": 33.4625701156317
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 8.735194549538774,
+      "entropia": 7.999827565749646,
+      "pixeis_corretos_pct": 0.3903388977050781
+    }
+  },
+  "plane.png": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.61101531982422,
+      "UACI": 33.456906262566065
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 6.328598259839761,
+      "entropia": 7.999814662614948,
+      "pixeis_corretos_pct": 0.38898468017578125
+    }
+  }
+}

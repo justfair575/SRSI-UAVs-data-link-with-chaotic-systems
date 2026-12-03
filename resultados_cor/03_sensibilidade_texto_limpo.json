@@ -1,0 +1,72 @@
+{
+  "airplane.png": {
+    "modo_A_protocolo": {
+      "NPCR": 99.60747400919595,
+      "UACI": 33.470301808874595
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.00012715657552083332,
+      "UACI": 3.2661787045547385e-05
+    }
+  },
+  "baboon.png": {
+    "modo_A_protocolo": {
+      "NPCR": 99.6104621887207,
+      "UACI": 33.452079398959285
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.00012715657552083332,
+      "UACI": 5.722045898437499e-05
+    }
+  },
+  "house.png": {
+    "modo_A_protocolo": {
+      "NPCR": 99.61036682128906,
+      "UACI": 33.4301520453559
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.0005086263020833333,
+      "UACI": 0.00022239934385212415
+    }
+  },
+  "peppers.png": {
+    "modo_A_protocolo": {
+      "NPCR": 99.6074358622233,
+      "UACI": 33.468239977468855
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.00012715657552083332,
+      "UACI": 3.86456258935866e-05
+    }
+  },
+  "road.jpg": {
+    "modo_A_protocolo": {
+      "NPCR": 99.60795084635417,
+      "UACI": 33.472531237633405
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.00012715657552083332,
+      "UACI": 4.949133380565768e-05
+    }
+  },
+  "topview.jpg": {
+    "modo_A_protocolo": {
+      "NPCR": 99.61029688517253,
+      "UACI": 33.46731776817171
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.00012715657552083332,
+      "UACI": 2.9919194240196077e-05
+    }
+  },
+  "woman.png": {
+    "modo_A_protocolo": {
+      "NPCR": 99.61107889811198,
+      "UACI": 33.45392583709916
+    },
+    "modo_B_keystream_fixa": {
+      "NPCR": 0.0005086263020833333,
+      "UACI": 0.00029320810355392156
+    }
+  }
+}

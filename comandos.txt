@@ -1,0 +1,29 @@
+pip install numpy pillow matplotlib
+python uav_crypto.py selftest
+
+# Demonstração (vídeo)
+python uav_crypto.py genkey --out chave.hex
+python uav_crypto.py encrypt imagens/peppers.png pacote.bin --keyfile chave.hex --seq 1 --cipher-png peppers_cifrada.png
+python uav_crypto.py decrypt pacote.bin peppers_rec.png --keyfile chave.hex
+python -c "d=bytearray(open('pacote.bin','rb').read()); d[100]^=1; open('adulterado.bin','wb').write(d)"
+python uav_crypto.py decrypt adulterado.bin x.png --keyfile chave.hex              # deve dar REJEITADO
+python uav_crypto.py decrypt pacote.bin x.png --keyfile chave.hex --min-seq 2      # replay: REJEITADO
+
+# Bateria principal (valores finais: sem reduzir --trials)
+python avaliacao.py all --images imagens     --size 512 --gray --no-upscale --fig-n 12 --out resultados_cinza
+python avaliacao.py all --images imagens_cor --size 512        --no-upscale --fig-n 7  --out resultados_cor
+
+# Efeito da dimensão
+python avaliacao.py all --images imagens      --size 256 --gray --no-figs --out resultados_256
+python avaliacao.py all --images imagens_1024 --size 1024 --gray --no-upscale --no-figs --out resultados_1024   # só airport e plane
+
+# NIST: gera o ficheiro e depois corre o NIST STS
+python avaliacao.py nist --n 100 --size 512 --out resultados
+#   ./assess 1000000 -> [0] input file -> resultados/nist_cipher.bin -> [1] todos os testes
+#   -> parâmetros por omissão -> 200 sequências -> [1] formato binário
+
+# Tempos (corre em cada máquina)
+python avaliacao.py bench --size 256 512 1024 --reps 10 --gray --out resultados_tempos
+python avaliacao.py bench --size 256 512 1024 --reps 10        --out resultados_tempos
+
+# Interoperabilidade: encrypt na máquina A, decrypt na máquina B, e ao contrário

@@ -1,0 +1,79 @@
+{
+  "airplane.png": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.60965474446614,
+      "UACI": 33.4654503117979
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 7.981733583817603,
+      "entropia": 7.999759478245632,
+      "pixeis_corretos_pct": 0.39034525553385413
+    }
+  },
+  "baboon.png": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.60650126139322,
+      "UACI": 33.46935476664625
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 8.772726717480634,
+      "entropia": 7.999770861980039,
+      "pixeis_corretos_pct": 0.3934987386067708
+    }
+  },
+  "house.png": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.61435953776042,
+      "UACI": 33.39731213937398
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 8.91333879791095,
+      "entropia": 7.999099073124941,
+      "pixeis_corretos_pct": 0.3856404622395833
+    }
+  },
+  "peppers.png": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.60823059082031,
+      "UACI": 33.448247074301726
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 8.079984779794795,
+      "entropia": 7.999764517436725,
+      "pixeis_corretos_pct": 0.3917694091796875
+    }
+  },
+  "road.jpg": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.61044311523438,
+      "UACI": 33.45391815783931
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 6.025674983671548,
+      "entropia": 7.999770691295629,
+      "pixeis_corretos_pct": 0.38955688476562506
+    }
+  },
+  "topview.jpg": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.60650126139323,
+      "UACI": 33.45401489656736
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 7.916081350296605,
+      "entropia": 7.999771107259283,
+      "pixeis_corretos_pct": 0.39349873860677087
+    }
+  },
+  "woman.png": {
+    "cifras_com_chave_1bit_diferente": {
+      "NPCR": 99.60947672526042,
+      "UACI": 33.469638400607636
+    },
+    "decifra_com_chave_errada": {
+      "psnr": 8.832551126240045,
+      "entropia": 7.999075413025407,
+      "pixeis_corretos_pct": 0.3905232747395833
+    }
+  }
+}

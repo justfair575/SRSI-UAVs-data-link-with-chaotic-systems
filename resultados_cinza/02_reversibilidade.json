@@ -1,0 +1,50 @@
+{
+  "airplane.png": {
+    "identica": true,
+    "mse": 0.0
+  },
+  "airport.png": {
+    "identica": true,
+    "mse": 0.0
+  },
+  "baboon.png": {
+    "identica": true,
+    "mse": 0.0
+  },
+  "house.png": {
+    "identica": true,
+    "mse": 0.0
+  },
+  "peppers.png": {
+    "identica": true,
+    "mse": 0.0
+  },
+  "plane.png": {
+    "identica": true,
+    "mse": 0.0
+  },
+  "road.jpg": {
+    "identica": true,
+    "mse": 0.0
+  },
+  "scale.png": {
+    "identica": true,
+    "mse": 0.0
+  },
+  "tank.png": {
+    "identica": true,
+    "mse": 0.0
+  },
+  "tank2.png": {
+    "identica": true,
+    "mse": 0.0
+  },
+  "topview.jpg": {
+    "identica": true,
+    "mse": 0.0
+  },
+  "woman.png": {
+    "identica": true,
+    "mse": 0.0
+  }
+}
